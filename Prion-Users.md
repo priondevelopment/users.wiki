@@ -1,1 +1,0 @@
-Prion users add the databases required to store and manage users. Users are cached automatically when created and updated. The package provides routes to create users and accounts, manage permissions and associate users with permissions.
