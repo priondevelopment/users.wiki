@@ -77,8 +77,8 @@
 | **/user/role** | _(POST)_ | Create a new role |
 | **/user/role/{id}** | _(GET)_ | Show all details about a single role |
 | **/user/role/{id}** | _(POST)_ | Update a single role |
-| **/user/{id}/roles}** | _(GET)_ | Show all roles for a user |
-| **/user/{id}/roles}** | _(POST)_ | Update roles for a user |
+| **/user/{id}/roles** | _(GET)_ | Show all roles for a user |
+| **/user/{id}/roles** | _(POST)_ | Update roles for a user |
 | **/user/role/{id}/users** | _(GET)_ | Show all users with a specific role |
 | **/user/role/{id}/users** | _(POST)_ | Add multiple users to a role |
 | **/user/roles/groups** | _(GET)_ | Show all role groups |
