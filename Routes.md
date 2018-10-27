@@ -45,7 +45,27 @@
 |:----- |-|:----------- |
 | **/account/{id}** | _(GET)_ | Load data for the account. |
 | **/account/{id}** | _(POST)_ | Update an account. |
+| **/account/{id}/deactivate** | _(GET)_ | Deactivate an account. |
+| **/account/{id}/delete** | _(GET)_ | Delete an account. |
 | **/account/{id}/users** | _(GET)_ | All users with access to the account. |
 | **/account/{id}/user/{user_id}** | _(GET)_ | View permissions for a specific user on an account. |
 
 ## Manage Account Permissions
+| Route | | Description |
+|:----- |-|:----------- |
+| **/account/permissions** | _(GET)_ | Show all permissions available |
+| **/account/permission** | _(POST)_ | Create a new account permission |
+| **/account/permission/{id}/deactivate** | _(GET)_ | Deactivate a Permission |
+| **/account/permission/{id}/delete** | _(GET)_ | Delete a Permission |
+| **/account/permission/{id or slug}** | _(GET)_ | Pull details for an account permission |
+| **/account/permission/{id or slug}** | _(POST)_ | Update an account permission |
+| **/account/permission/{id or slug}/users** | _(GET)_ | Show all users of a permission |
+| **/account/permission/{id or slug}/user/{id or email}** | _(POST)_ | Add or remove a user from a permission |
+| **/account/permissions/groups** | _(GET)_ | Show all permissions groups available |
+| **/account/permissions/group** | _(POST)_ | Create a new permission group |
+| **/account/permissions/group/{id}** | _(GET)_ | Show details of a permission group including all permissions |
+| **/account/permissions/group/{id}/deactivate** | _(GET)_ | Deactivate a group |
+| **/account/permissions/group/{id}/delete** | _(GET)_ | Delete a group |
+| **/account/permissions/group/{id}/permission** | _(POST)_ | Add or remove permission/s from a group |
+| **/account/permissions/group/{id}/users** | _(GET)_ | Show all users in a permission group |
+| **/account/permissions/group/{id}/user** | _(POST)_ | Add or remove a user from a group |
