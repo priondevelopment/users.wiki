@@ -41,6 +41,8 @@
 | **/user/account/{id}** | _(GET)_ | Load data for the selected user account. |
 
 ## View and Manage Account
+| Route | | Description |
+|:----- |-|:----------- |
 | **/account/{id}** | _(GET)_ | Load data for the account. |
 | **/account/{id}** | _(POST)_ | Update an account. |
 | **/account/{id}/users** | _(GET)_ | All users with access to the account. |
