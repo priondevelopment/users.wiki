@@ -1,1 +1,1 @@
-Welcome to the users wiki!
+Welcome to Prion Users, the package to create and manage your users, account and permissions.
