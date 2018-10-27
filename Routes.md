@@ -69,3 +69,22 @@
 | **/account/permissions/group/{id}/permission** | _(POST)_ | Add or remove permission/s from a group |
 | **/account/permissions/group/{id}/users** | _(GET)_ | Show all users in a permission group |
 | **/account/permissions/group/{id}/user** | _(POST)_ | Add or remove a user from a group |
+
+## Manage Roles
+| Route | | Description |
+|:----- |-|:----------- |
+| **/user/roles** | _(GET)_ | Show all roles |
+| **/user/role** | _(POST)_ | Create a new role |
+| **/user/role/{id}** | _(GET)_ | Show all details about a single role |
+| **/user/role/{id}** | _(POST)_ | Update a single role |
+| **/user/{id}/roles}** | _(GET)_ | Show all roles for a user |
+| **/user/{id}/roles}** | _(POST)_ | Update roles for a user |
+| **/user/role/{id}/users** | _(GET)_ | Show all users with a specific role |
+| **/user/role/{id}/users** | _(POST)_ | Add multiple users to a role |
+| **/user/roles/groups** | _(GET)_ | Show all role groups |
+| **/user/roles/group** | _(POST)_ | Create a new role group |
+| **/user/roles/group/{id}** | _(GET)_ | Pull details for a single role group |
+| **/user/roles/group/{id}** | _(POST)_ | Update a role group |
+| **/user/roles/group/{id}/users** | _(GET)_ | Show all users in a group |
+| **/user/roles/group/{id}/users** | _(POST)_ | Update users in the group |
+| **/user/roles/group/{id}/role** | _(POST)_ | Add or remove roles from the group |
