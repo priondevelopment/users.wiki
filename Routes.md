@@ -1,6 +1,11 @@
 ## Create/Manage User
+Create and manage users, including the ability to import contacts into the platform. If a contact already exists, the existing contact will be updated. We will not update a user's email address and we will not overwrite the unsubscribe/GDPR opt out with an import.
+
 | Route | | Description |
 |:----- |-|:----------- |
+| **/users** | _(GET)_ | Pull a list of users. |
+| **/users/import** | _(POST)_ | Import users from a CSV or JSON object. |
+| **/users/export** | _(GET)_ | Export users into a CSV or JSON object. |
 | **/user/{id}** | _(GET)_ | Pull a user from a user id or email address. |
 | **/user/{id}** | _(POST)_ | Update a user. |
 | **/user/{id}/password/request** | _(POST)_ | Request a password request through email. |
@@ -12,15 +17,21 @@
 | **/user/create/password** | _(POST)_ | Create a password for a new user |
 
 ## User Login/Logout
+Log a user into our out of a session. A user id is associated with an API token when a user is successfully logged into the API. There's two ways to login a user to the API, a one step and two step process. The two step process allows us to send a password to the server with one-way encryption.
+
 | Route | | Description |
 |:----- |-|:----------- |
 | **/user/login** | _(POST)_ | Attempt to login a user in one step |
-| **/user/login/username** | _(POST)_ | Attempt to login a user with a username, return a token to encrypt the password 
+| **/user/login/username** | _(POST)_ | Attempt to login a user with a username (email address), return a token to encrypt the password 
 | **/user/login/password** | _(POST)_ | Attempt to login with the password and encrypted token |
+| **/user/login/verification** | _(POST)_ | If 2-step verification is turned on, a user receives a verification token by email or text. Return the verification token in this step to verify the login attempt.  |
 | **/user/logout** | _(GET)_ | Logout current user |
+| **/user/logout/all** | _(GET)_ | Log the current user out of all sessions |
 | **/user/{id}/logout** | _(GET)_ | Log a user out of all sessions |
 
 ## Verify User
+Users provide the API with various means to contact them. These routes allow use to verify email addresses and phone numbers.
+
 | Route | | Description |
 |:----- |-|:----------- |
 | **/user/verify/email** | _(GET)_ | Send the email address a verification link. |
