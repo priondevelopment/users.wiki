@@ -84,7 +84,7 @@ Users provide the API with various means to contact them. These routes allow use
 ## Manage Roles
 | Route | | Description |
 |:----- |-|:----------- |
-| **/user/roles** | _(GET)_ | Show all roles |
+| **/user/roles** | _(GET)_ | Show all roles in the platform. |
 | **/user/role** | _(POST)_ | Create a new role |
 | **/user/role/{id}** | _(GET)_ | Show all details about a single role |
 | **/user/role/{id}** | _(POST)_ | Update a single role |
